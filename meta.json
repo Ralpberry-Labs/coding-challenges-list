@@ -1,0 +1,26 @@
+{
+  "description": "Curated coding challenges list: Advent of Code, Project Euler, build-your-own-x projects (shell, Redis, Git, interpreter, database), distributed systems, CTF and performance challenges, with difficulty, time and cost.",
+  "topics": [
+    "coding-challenges",
+    "programming-challenges",
+    "build-your-own-x",
+    "advent-of-code",
+    "project-euler",
+    "competitive-programming",
+    "ctf",
+    "distributed-systems",
+    "learn-to-code",
+    "programming-practice",
+    "software-engineering",
+    "awesome-list",
+    "programming",
+    "interview-preparation",
+    "coding-interviews",
+    "coding-challenge",
+    "interview",
+    "interview-questions",
+    "javascript",
+    "algorithms"
+  ],
+  "pages": true
+}

@@ -1,0 +1,6 @@
+title: "Coding Challenges List: Famous Programming Challenges and Build-Your-Own-X Projects"
+description: "Curated coding challenges list: Advent of Code, Project Euler, build-your-own-x projects (shell, Redis, Git, interpreter, database), distributed systems, CTF and performance challenges, with difficulty, time and cost."
+theme: jekyll-theme-cayman
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
